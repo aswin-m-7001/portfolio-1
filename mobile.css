@@ -1,0 +1,5 @@
+@media (max-width:850px){
+  .menu{display:grid!important;position:fixed;right:1.25rem;top:.85rem;z-index:1000;min-width:38px;min-height:38px;place-content:center;background:#9e1826!important;opacity:1!important;visibility:visible!important}
+  .menu i{display:block;background:#f1ede7}
+}
+@media (max-width:500px){.hero-top span:last-child{display:none}}
